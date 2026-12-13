@@ -1,0 +1,21 @@
+{
+  "dashboard": "<section class=\"panel\" id=\"p-budget\">\n<h2>Monthly budget</h2>\n<p class=\"sub\">Needs first, wants second, and a tiny emergency cushion — even $10 at a time. Totals update as you type.</p>\n<h3>Money in (per month)</h3>\n<table class=\"budget\">\n<tr><td class=\"n\">Job / paychecks</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"in\" aria-label=\"Job or paychecks per month\"></td></tr>\n<tr><td class=\"n\">Benefits</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"in\" aria-label=\"Benefits per month\"></td></tr>\n<tr><td class=\"n\">Other</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"in\" aria-label=\"Other income per month\"></td></tr>\n<tr class=\"total\"><td>Total in</td><td style=\"text-align:right\" id=\"t-in\">$0</td></tr>\n</table>\n<h3>Needs</h3>\n<table class=\"budget\">\n<tr><td class=\"n\">Rent / housing</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"needs\" aria-label=\"Rent or housing per month\"></td></tr>\n<tr><td class=\"n\">Food / groceries</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"needs\" aria-label=\"Food or groceries per month\"></td></tr>\n<tr><td class=\"n\">Phone</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"needs\" aria-label=\"Phone per month\"></td></tr>\n<tr><td class=\"n\">Transport</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"needs\" aria-label=\"Transport per month\"></td></tr>\n<tr><td class=\"n\">Medications / health</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"needs\" aria-label=\"Medications or health per month\"></td></tr>\n<tr class=\"total\"><td>Total needs</td><td style=\"text-align:right\" id=\"t-needs\">$0</td></tr>\n</table>\n<h3>Wants</h3>\n<table class=\"budget\">\n<tr><td class=\"n\">Eating out</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"wants\" aria-label=\"Eating out per month\"></td></tr>\n<tr><td class=\"n\">Fun / streaming / games</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"wants\" aria-label=\"Fun, streaming or games per month\"></td></tr>\n<tr><td class=\"n\">Other</td><td><input type=\"number\" min=\"0\" step=\"1\" class=\"amt\" data-g=\"wants\" aria-label=\"Other wants per month\"></td></tr>\n<tr class=\"total\"><td>Total wants</td><td style=\"text-align:right\" id=\"t-wants\">$0</td></tr>\n</table>\n<table class=\"budget\" style=\"margin-top:14px\">\n<tr><td class=\"n\">Emergency cushion</td><td><input type=\"number\" min=\"0\" step=\"1\" id=\"cushion\" aria-label=\"Emergency cushion per month\"></td></tr>\n<tr class=\"total\"><td>Left over</td><td style=\"text-align:right\"><span id=\"leftover\" class=\"pos\">$0</span></td></tr>\n</table>\n</section>",
+  "download": {
+    "name": "monthly-budget-starter.txt",
+    "text": "MONTHLY BUDGET STARTER\nNeeds first, wants second, and a tiny emergency cushion — even $10 at a time.\nRedo this each month; your first month out is the hardest to predict.\n\nMONEY IN (per month)\nJob / paychecks:        $________\nBenefits:               $________\nOther:                  $________\nTOTAL IN:               $________\n\nNEEDS\nRent / housing:         $________\nFood / groceries:       $________\nPhone:                  $________\nTransport:              $________\nMedications / health:   $________\nTOTAL NEEDS:            $________\n\nWANTS\nEating out:             $________\nFun / streaming / games:$________\nOther:                  $________\nTOTAL WANTS:            $________\n\nEMERGENCY CUSHION (aim: even $10/month to start): $________\nLEFT OVER (in - needs - wants - cushion):        $________"
+  },
+  "fieldIds": [
+    "income-pay",
+    "income-benefits",
+    "income-other",
+    "needs-rent",
+    "needs-food",
+    "needs-phone",
+    "needs-transport",
+    "needs-health",
+    "wants-eating",
+    "wants-fun",
+    "wants-other",
+    "emergency-cushion"
+  ]
+}
